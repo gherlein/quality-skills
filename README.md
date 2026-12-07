@@ -23,6 +23,10 @@ Each skill is a folder with a `SKILL.md`. Copy a folder into your agent's skills
 
 Some skills refer to skills in the sibling repos by name; they work best installed together. Read a skill before installing it -- several assume a Makefile in every project and Debian/Ubuntu.
 
+## Credits
+
+Original works by Greg Herlein. `security-rules` uses the public [STRIDE](https://learn.microsoft.com/en-us/azure/security/develop/threat-modeling-tool-threats) threat model and the [OWASP Top 10](https://owasp.org/Top10/) categories as checklists.
+
 ## License
 
 MIT unless a skill's folder states otherwise. See [LICENSE](LICENSE).
